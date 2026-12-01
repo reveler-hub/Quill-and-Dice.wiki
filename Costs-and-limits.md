@@ -1,0 +1,69 @@
+# Costs and limits
+
+## How the game keeps turns cheap
+
+The GM is only asked for what needs imagination. Everything else happens on your computer, for free:
+
+- **The game does every rule and number**, so the GM's messages are short: it asks the game for a roll or a fight
+  instead of working them out.
+- **Caching.** Each turn re-sends the GM's instructions and the story so far, but the AI provider keeps a copy of
+  what it saw last time and charges much less for it: about 5% of the normal price on Claude, and 5 to 10% on
+  Gemini (where it's "best effort": usually about half of each request).
+- **Only what changed.** Your character sheet is sent once and again only when it changes (a level-up, new gear).
+- **One message per round of a fight.** Attacks and spells made with commands are held until you end your turn
+  (`/end` or F2), and the whole round, every enemy's turn included, goes to the GM in one message.
+- **Recaps.** A long story is folded into a short "story so far" written by a cheaper model (see
+  [How the GM works](How-the-GM-works#remembering-a-long-story)).
+- **Low effort.** Narration doesn't need deep reasoning, so the GM runs at `low` effort unless you change it.
+
+## Roughly what a turn costs
+
+The top bar shows a running estimate when you play with an API key. Prices are the providers' own (December 2026)
+and change from time to time.
+
+| GM | About per turn | Notes |
+|---|---|---|
+| Claude Opus 5.5 (API key, the default) | 2 cents | $4 / $20 per million tokens in / out |
+| Claude Sonnet 5.5 (API key) | 1 cent | `model = "claude-sonnet-5-5"` |
+| Claude Code login | nothing extra | counts against your plan's usage limits |
+| Gemini 4 Hydrogen (paid key) | 2 cents | the top of the Gemini ladder |
+| Gemini 3.8 Flash (paid key) | 1 cent | Google's Flash prices double on 1 January 2027 |
+| Gemini Flash-Lite (paid key) | under half a cent | |
+| Gemini (free key) | nothing | about 20 requests a day per model |
+
+A turn with a dice roll or a game action takes an extra request or two, so it costs a little more than one with
+only talking. In a live test, 13 turns on Claude Opus with 3 recaps cost about $0.29.
+
+## When it runs out
+
+The game never loses your story: the game is saved, and the popup offers **Retry** (send it again) and **Ok**
+(your words go back in the box, so nothing has to be typed again). Commands like `/roll` and `/rules` keep
+working.
+
+### Claude Code login
+
+Your plan's usage limit is reached: the popup says **"Usage limit reached"** and, when Claude Code says, the time
+it comes back. Choose Retry once it's back.
+
+### Claude API key
+
+- **Out of credit**: add credit in your Claude API account, then Retry.
+- **Monthly spending cap reached**: the GM can't answer until the cap resets (or you raise it).
+- **Too many requests**: wait a minute, then Retry.
+- **Max, Ultra or Team credit used up**: it renews next month (it doesn't roll over).
+
+### Gemini key
+
+- **A model's free daily limit is used up**: the game moves down to the next model by itself and tells you.
+- **Every model's limit is used up**: the popup says so; the limits reset at midnight Pacific time.
+- **Too fast** (free key): the game waits and tries again by itself; you only see a popup if that fails twice.
+- **Busy**: the game moves down to the next model. If every model is busy, wait a minute and Retry.
+
+## Ways to spend less
+
+- Pick a cheaper model in the [Settings](Settings): `"claude-sonnet-5-5"` or `"gemini-3.8-flash"`.
+- Keep `effort` at `"low"`.
+- Use the free shortcuts in fights (`/attack`, `/cast`, then `/end`): they cost no GM request until the round
+  ends. See [Commands](Commands#combat-shortcuts).
+- Long pauses between turns are fine for your game, but the provider's cache may expire (after about 5 minutes on
+  Claude), so the first turn after a break costs a little more.

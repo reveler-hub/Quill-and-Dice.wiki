@@ -1,0 +1,104 @@
+# Choosing your GM
+
+The GM (Game Master) is the AI that tells the story, plays everyone you meet and decides what happens. The game
+itself does every roll and sum, so whichever GM you pick, the rules and dice work the same.
+
+The first time you start the game, it asks **"Which GM do you want to use?"**: Claude or Gemini.
+
+| | Claude | Gemini |
+|---|---|---|
+| Made by | Anthropic | Google |
+| What you need | a Claude plan with Claude Code, or a Claude API key | a Gemini API key |
+| Free option | no (but Max, Ultra and Team plans include API credit) | yes, with tight daily limits |
+| Storytelling | the strongest | good; the smaller models are simpler |
+
+You can change your mind later: see [Switching GM](#switching-gm).
+
+## Claude
+
+There are two ways to connect Claude. If both are there, a new story uses the API key.
+
+### With your Claude Code login (no key needed)
+
+If you have a Claude plan (Pro, Max, Ultra, Team), the game can use your Claude Code login. Turns count against
+your plan's usage limits, the same as using Claude Code yourself.
+
+1. Install the `claude` command-line tool:
+   - Linux and Mac: `curl -fsSL https://claude.ai/install.sh | bash`
+   - Windows (PowerShell): `irm https://claude.ai/install.ps1 | iex`
+2. Open a **new** terminal window, type `claude`, and log in. Then type `/exit`.
+3. Start the game with `quill`. The top bar says **GM: Claude Code**.
+
+**The Claude desktop app on its own isn't enough.** It keeps its own copy of Claude Code and its login to itself,
+so the game can't use it. Install the `claude` command as above, even if you already have the app.
+
+The GM is sandboxed: it can't use Claude Code's files, shell or web tools, and none of your Claude Code settings,
+hooks or MCP servers are loaded. It only gets the game's own actions.
+
+### With a Claude API key
+
+An API key is paid per use, from your Claude API account (the Claude Console).
+
+1. Go to https://platform.claude.com, sign in, add credit, and make an API key (it starts with `sk-ant-`).
+2. Start the game. If Claude Code isn't set up, it asks for the key: paste it in. Otherwise type `/apikey claude`.
+3. The top bar shows the model (e.g. **GM: Opus 5.5**) and a running estimate of what you've spent.
+
+The key is kept in its own private file next to your settings (`api-key`), readable only by your account, and only
+this game uses it. It's never shown in full, saved in your game or sent to the GM. `/apikey forget` removes it.
+(If you set the `ANTHROPIC_API_KEY` environment variable, that works too and wins over a saved key.)
+
+**On Claude Max, Ultra or Team?** Your plan includes monthly API credit: $100 on Max, $200 on Ultra, and on Team
+$20 to $100 a seat (up to $500 pooled). So you can play with a key at no extra cost:
+
+1. In your Claude billing settings, link a Claude Console account and claim the credit.
+2. Make an API key in the Console, and paste it into the game.
+
+The credit renews each month and doesn't roll over. Free and Pro plans don't include it. Details:
+https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers
+
+## Gemini
+
+Gemini uses an API key from Google AI Studio.
+
+1. Go to https://aistudio.google.com, sign in with a Google account, and make an API key.
+2. Start the game and pick Gemini (or type `/apikey gemini`), and paste the key in.
+3. The game checks the key with Google, and tells you if it's a free one.
+
+The key is kept in its own private file (`gemini-key`), like the Claude key. The game only ever uses the key you
+give it: a `GEMINI_API_KEY` set on your computer for other programs is ignored.
+
+### Free or paid?
+
+**A paid key is recommended.** A free key works, but:
+
+- Google's free tier allows only about **20 GM requests a day for each model**, and a turn often takes 2 or 3
+  (one more for each roll or game action). That's roughly 8 to 10 turns a day per model. The limit resets at
+  midnight Pacific time.
+- Only **5 requests a minute**. On a free key the game spaces its requests out by itself (you'll see "The GM is
+  thinking" a little longer when you play fast).
+- Google may use what you send on the free tier to improve its products. Paid keys aren't used that way.
+
+To make your key a paid one, turn on billing for its project in Google AI Studio.
+
+### The model ladder
+
+The game starts with the best Gemini model your key can use, and moves down a step when a model is busy or its
+daily limit is used up:
+
+Gemini 4 Hydrogen → 3.8 Flash → 3.6 Flash → 3 Flash (preview) → 3.5 Flash-Lite → 3.1 Flash-Lite
+
+Each step down is a smaller model, so the storytelling may get simpler as the day goes on. The game tells you when
+it moves down, and the top bar shows the model in use. Each model has its own free daily limit, so moving down also
+means a free key keeps playing longer.
+
+To start lower (cheaper on a paid key), set `model = "gemini-3.8-flash"` in the [Settings](Settings).
+
+## Switching GM
+
+- **Change your GM** with the `backend` setting: `"gemini"`, or for Claude `"cli"` (Claude Code) or `"api"` (a
+  key). See [Settings](Settings).
+- **A story keeps the GM it was started with**, which remembers it. If that GM stops working (say you log out of
+  Claude Code) or you switch, the story moves to the new GM, which gets a recap of the story so far and picks up
+  where you left off. The game tells you when this happens.
+- **No GM at all?** The game still runs, with the GM offline, and tells you why and what to do. Commands like
+  `/roll`, `/check` and `/rules` work without it.
