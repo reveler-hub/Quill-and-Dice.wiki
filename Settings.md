@@ -38,9 +38,9 @@ one and why.
 | `model` | Claude API key: `claude-opus-5-5`; Claude Code: its own default; Gemini: `gemini-4-hydrogen` | Which model tells the story. A Claude model name only applies to Claude, and a `gemini-` one only to Gemini. Cheaper: `"claude-sonnet-5-5"` or `"gemini-3.8-flash"` |
 | `effort` | `"low"` | How much thought the GM puts into each reply: `"low"`, `"medium"` or `"high"` (also `"xhigh"` and `"max"` on Claude). More is slower and costs more |
 | `long_cache` | `false` | With a Claude API key: `true` keeps Claude's cache for an hour instead of 5 minutes, so turns after a pause of 5 to 60 minutes cost less. Each cache write costs 2× the input price instead of 1.25×, so it only pays off if you often pause that long (see [Costs and limits](Costs-and-limits#the-hour-long-cache-long_cache)) |
-| `language` | your computer's language | The language the GM tells the story in, e.g. `"Spanish"`. The GM also switches if you write in another language. The game's own screens and commands stay in English |
-| `backend` | `"gemini"` if you picked Gemini; otherwise a Claude API key if there is one, then Claude Code | Which GM, and how the game reaches it: `"gemini"`, `"api"` (a Claude API key) or `"cli"` (your Claude Code login) |
-| `saves` | your saves folder (below) | Where games are saved: any folder, e.g. `"~/Games/quill-and-dice"` |
+| `language` | Your computer's language | The language the GM tells the story in, e.g. `"Spanish"`. The GM also switches if you write in another language. The game's own screens and commands stay in English |
+| `backend` | `"gemini"` If you picked Gemini; otherwise a Claude API key if there is one, then Claude Code | Which GM, and how the game reaches it: `"gemini"`, `"api"` (a Claude API key) or `"cli"` (your Claude Code login) |
+| `saves` | Your saves folder (below) | Where games are saved: any folder, e.g. `"~/Games/quill-and-dice"` |
 | `update_check` | `true` | Look for a newer version on GitHub when the game starts and every hour. `false` turns it off |
 | `dev` | `false` | `true` turns on `/gm`, a developer command that calls the GM's actions by hand (it can hand out anything, so it's off in normal play) |
 
@@ -55,9 +55,9 @@ These sit in the same folder as `settings.toml`:
 
 | File | What it holds |
 |---|---|
-| `api-key` | your Claude API key, readable only by your account |
-| `gemini-key` | your Gemini API key, readable only by your account |
-| `gemini-tier` | whether your Gemini key is free or paid (so a free key's requests are spaced out) |
+| `api-key` | Your Claude API key, readable only by your account |
+| `gemini-key` | Your Gemini API key, readable only by your account |
+| `gemini-tier` | Whether your Gemini key is free or paid (so a free key's requests are spaced out) |
 
 Your keys aren't in `settings.toml`, so you can share or show that file safely. `/settings` only ever shows a
 key's last four characters.
