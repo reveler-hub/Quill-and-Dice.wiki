@@ -7,13 +7,13 @@ talked into things. So the work is split:
 
 | On your computer (instant, free) | The GM |
 |---|---|
-| every dice roll, advantage and disadvantage, critical hits | the story and narration |
-| HP, damage, healing, death saves | which checks to ask for, and how hard (the DC) |
-| attacks, AC, spells, spell slots, concentration | which monsters show up |
-| weapon mastery, sneak attack, class and species features | when enemies flee or surrender |
-| grapples, shoves, hiding, potions, thrown flasks | loot, quests, and XP for clever play |
-| initiative, turn order, and every monster's turn | playing everyone you meet |
-| inventory, gold, XP, levelling up, rests, conditions | |
+| Every dice roll, advantage and disadvantage, critical hits | The story and narration |
+| HP, damage, healing, death saves | Which checks to ask for, and how hard (the DC) |
+| Attacks, AC, spells, spell slots, concentration | Which monsters show up |
+| Weapon mastery, sneak attack, class and species features | When enemies flee or surrender |
+| Grapples, shoves, hiding, potions, thrown flasks | Loot, quests, and XP for clever play |
+| Initiative, turn order, and every monster's turn | Playing everyone you meet |
+| Inventory, gold, XP, levelling up, rests, conditions | |
 
 ## The GM's actions
 
