@@ -10,7 +10,7 @@ The first time you start the game, it asks **"Which GM do you want to use?"**: C
 | Made by | Anthropic | Google |
 | What you need | A Claude plan with Claude Code, or a Claude API key | A Gemini API key |
 | Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits |
-| Storytelling | The strongest | good; the smaller models are simpler |
+| Storytelling | The strongest | Good; the smaller models are simpler |
 
 You can change your mind later: see [Switching GM](#switching-gm).
 
