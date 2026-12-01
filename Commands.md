@@ -11,30 +11,30 @@ Commands run on your computer: they're instant, free, and work even when the GM 
 
 | Key | What it does |
 |---|---|
-| Ctrl+R | roll the check the GM asked for |
-| F2 | end your turn in a fight |
-| F1 | help |
-| Ctrl+S | save (the game also saves by itself) |
-| Ctrl+Q | quit (your game is saved) |
-| Ctrl+P | the command palette |
+| Ctrl+R | Roll the check the GM asked for |
+| F2 | End your turn in a fight |
+| F1 | Help |
+| Ctrl+S | Save (the game also saves by itself) |
+| Ctrl+Q | Quit (your game is saved) |
+| Ctrl+P | The command palette |
 
 ## Everyday commands
 
 | Command | What it does |
 |---|---|
-| `/roll` | roll the check the GM asked for. `/roll 2d6+3` rolls any dice; add `adv` or `dis` for a d20 with advantage or disadvantage |
-| `/end` | end your turn in a fight |
-| `/rules advantage` | explain a rule, condition or weapon mastery. `/rules` on its own lists every topic |
-| `/spells` | your spells and spell slots |
-| `/learn` | pick the spells you're owed after levelling up |
-| `/swap cure wounds for entangle` | cleric or ranger: change a prepared spell after a long rest |
-| `/copy spell scroll (fireball)` | wizard: copy a scroll into your spellbook (2 hours and 50 GP per spell level) |
-| `/inspiration` | spend Heroic Inspiration by itself on your next failed roll |
-| `/newgame` | start a new hero (your current game stays saved) |
-| `/load` | switch between saved games |
-| `/settings` | where the settings file is, and what each setting is now |
-| `/apikey` | add or replace the key for your GM. `/apikey claude` or `/apikey gemini` picks which; `/apikey forget` removes it |
-| `/help`, `/help combat` | the command lists |
+| `/roll` | Roll the check the GM asked for. `/roll 2d6+3` rolls any dice; add `adv` or `dis` for a d20 with advantage or disadvantage |
+| `/end` | End your turn in a fight |
+| `/rules advantage` | Explain a rule, condition or weapon mastery. `/rules` on its own lists every topic |
+| `/spells` | Your spells and spell slots |
+| `/learn` | Pick the spells you're owed after levelling up |
+| `/swap cure wounds for entangle` | Cleric or ranger: change a prepared spell after a long rest |
+| `/copy spell scroll (fireball)` | Wizard: copy a scroll into your spellbook (2 hours and 50 GP per spell level) |
+| `/inspiration` | Spend Heroic Inspiration by itself on your next failed roll |
+| `/newgame` | Start a new hero (your current game stays saved) |
+| `/load` | Switch between saved games |
+| `/settings` | Where the settings file is, and what each setting is now |
+| `/apikey` | Add or replace the key for your GM. `/apikey claude` or `/apikey gemini` picks which; `/apikey forget` removes it |
+| `/help`, `/help combat` | The command lists |
 
 ## Combat shortcuts
 
@@ -42,16 +42,16 @@ Optional: they do the same as telling the GM, straight away, and cost no GM requ
 
 | Command | What it does |
 |---|---|
-| `/attack goblin` | attack. `/attack goblin with shortsword` picks the weapon; `/attack goblin offhand` makes the Light extra attack |
-| `/shove goblin`, `/grapple goblin`, `/punch goblin` | unarmed strikes |
-| `/cast fire bolt at goblin` | cast a spell. Add `level 2` to cast it with a higher slot |
-| `/move goblin`, `/move away` | step up to an enemy, or back off out of reach |
-| `/dash`, `/disengage`, `/dodge`, `/hide`, `/stand`, `/escape` | the other things you can do on your turn |
-| `/use potion`, `/throw acid at goblin` | use or throw an item |
-| `/equip longsword`, `/unequip shield` | change what you're holding or wearing |
-| `/feature second wind` | a class or species power. `/feature` on its own lists yours |
-| `/rest short 2`, `/rest long` | rest, spending 2 hit dice on a short rest (the GM says if it's safe) |
-| `/check stealth`, `/save dex` | roll a check or save you weren't asked for. Add `adv`, `dis` or `dc 15` |
+| `/attack goblin` | Attack. `/attack goblin with shortsword` picks the weapon; `/attack goblin offhand` makes the Light extra attack |
+| `/shove goblin`, `/grapple goblin`, `/punch goblin` | Unarmed strikes |
+| `/cast fire bolt at goblin` | Cast a spell. Add `level 2` to cast it with a higher slot |
+| `/move goblin`, `/move away` | Step up to an enemy, or back off out of reach |
+| `/dash`, `/disengage`, `/dodge`, `/hide`, `/stand`, `/escape` | The other things you can do on your turn |
+| `/use potion`, `/throw acid at goblin` | Use or throw an item |
+| `/equip longsword`, `/unequip shield` | Change what you're holding or wearing |
+| `/feature second wind` | A class or species power. `/feature` on its own lists yours |
+| `/rest short 2`, `/rest long` | Rest, spending 2 hit dice on a short rest (the GM says if it's safe) |
+| `/check stealth`, `/save dex` | Roll a check or save you weren't asked for. Add `adv`, `dis` or `dc 15` |
 
 ## Short forms
 
