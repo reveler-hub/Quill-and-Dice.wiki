@@ -25,11 +25,11 @@ and change from time to time.
 |---|---|---|
 | Claude Opus 5.5 (API key, the default) | 2 cents | $4 / $20 per million tokens in / out |
 | Claude Sonnet 5.5 (API key) | 1 cent | `model = "claude-sonnet-5-5"` |
-| Claude Code login | nothing extra | Counts against your plan's usage limits |
+| Claude Code login | Nothing extra | Counts against your plan's usage limits |
 | Gemini 4 Hydrogen (paid key) | 2 cents | The top of the Gemini ladder |
 | Gemini 3.8 Flash (paid key) | 1 cent | Google's Flash prices double on 1 January 2027 |
 | Gemini Flash-Lite (paid key) | Under half a cent | |
-| Gemini (free key) | nothing | About 20 requests a day per model |
+| Gemini (free key) | Nothing | About 20 requests a day per model |
 
 A turn with a dice roll or a game action takes an extra request or two, so it costs a little more than one with
 only talking. In a live test, 13 turns on Claude Opus with 3 recaps cost about $0.29.
