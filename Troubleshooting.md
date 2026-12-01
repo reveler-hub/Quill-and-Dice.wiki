@@ -64,8 +64,9 @@ When a new version is out, a popup offers **View changelog**, **Update now** and
 - Installed with uv: `uv tool upgrade quill-and-dice`
 - A git copy: `git pull`, then `pip install -r requirements.txt`
 
-On Windows, close the game first: Windows won't let a program be replaced while it's running, so the popup tells
-you the command instead of offering Update now.
+On Windows, close the game first: Windows won't let a program be replaced while it's running. That's also why, on
+Windows, **Update now** carries on in a new window: it waits for the game to close, runs the upgrade and starts the
+game again there. If it can't finish, that window says what to run and waits for you to press Enter.
 
 ## Where are my saves and settings?
 
