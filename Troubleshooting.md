@@ -14,11 +14,11 @@ The game still runs without a GM, and the story window says why. The usual reaso
 
 | The note says | What to do |
 |---|---|
-| there's no API key, and Claude Code isn't installed | install the `claude` command and log in, or add a key with `/apikey` (see [Choosing your GM](Choosing-your-GM)) |
-| you're not logged in to Claude Code | quit, run `claude` in a terminal and log in, then start the game again |
-| the game is set to use Gemini, but there's no Gemini API key yet | `/apikey gemini` |
-| the game is set to use an API key, but there isn't one yet | `/apikey claude` |
-| the game was started without its virtual environment | (git copies) quit and start it with the virtual environment's Python, as the note says |
+| There's no API key, and Claude Code isn't installed | Install the `claude` command and log in, or add a key with `/apikey` (see [Choosing your GM](Choosing-your-GM)) |
+| You're not logged in to Claude Code | Quit, run `claude` in a terminal and log in, then start the game again |
+| The game is set to use Gemini, but there's no Gemini API key yet | `/apikey gemini` |
+| The game is set to use an API key, but there isn't one yet | `/apikey claude` |
+| The game was started without its virtual environment | (git copies) Quit and start it with the virtual environment's Python, as the note says |
 
 **Only have the Claude desktop app?** It isn't enough on its own: install the `claude` command too (see
 [Choosing your GM](Choosing-your-GM#with-your-claude-code-login-no-key-needed)).
@@ -35,15 +35,15 @@ Your game is saved either way, and nothing is lost.
 
 | Popup | Meaning |
 |---|---|
-| Usage limit reached | your Claude plan's usage is used up for now; it says when it comes back |
-| Out of API credit / Monthly spending cap reached | add credit, or wait for the cap to reset |
-| API key not accepted / Gemini key not accepted | the key has a typo or was turned off: Ok, then `/apikey` to replace it |
-| Free Gemini key: today's limit is used up | every Gemini model's free daily limit is used up; it resets at midnight Pacific time |
-| Free Gemini key: too fast | more than 5 requests in a minute; wait a minute, then Retry |
-| Gemini is busy / Claude is overloaded | the provider is very busy; wait a minute, then Retry |
-| Model not found | the model in your settings doesn't exist (any more): pick another in the [Settings](Settings) |
-| The GM got stuck | the GM took too many steps on one turn; what it did has happened, and Retry lets it carry on |
-| Couldn't reach Claude / Gemini | check your internet connection, then Retry |
+| Usage limit reached | Your Claude plan's usage is used up for now; it says when it comes back |
+| Out of API credit / Monthly spending cap reached | Add credit, or wait for the cap to reset |
+| API key not accepted / Gemini key not accepted | The key has a typo or was turned off: Ok, then `/apikey` to replace it |
+| Free Gemini key: today's limit is used up | Every Gemini model's free daily limit is used up; it resets at midnight Pacific time |
+| Free Gemini key: too fast | More than 5 requests in a minute; wait a minute, then Retry |
+| Gemini is busy / Claude is overloaded | The provider is very busy; wait a minute, then Retry |
+| Model not found | The model in your settings doesn't exist (any more): pick another in the [Settings](Settings) |
+| The GM got stuck | The GM took too many steps on one turn; what it did has happened, and Retry lets it carry on |
+| Couldn't reach Claude / Gemini | Check your internet connection, then Retry |
 
 See [Costs and limits](Costs-and-limits#when-it-runs-out) for more on running out.
 
