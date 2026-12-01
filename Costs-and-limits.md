@@ -65,5 +65,20 @@ it comes back. Choose Retry once it's back.
 - Keep `effort` at `"low"`.
 - Use the free shortcuts in fights (`/attack`, `/cast`, then `/end`): they cost no GM request until the round
   ends. See [Commands](Commands#combat-shortcuts).
-- Long pauses between turns are fine for your game, but the provider's cache may expire (after about 5 minutes on
-  Claude), so the first turn after a break costs a little more.
+- Long pauses between turns are fine for your game, but the provider's cache may expire (after 5 minutes on
+  Claude), so the first turn after a break costs more: the whole story is read again at the full price.
+
+### The hour-long cache (`long_cache`)
+
+With a Claude API key, you can choose to have Claude keep its cache for **an hour** instead of 5 minutes: set
+`long_cache = true` in the [Settings](Settings). It's off by default, because it isn't free:
+
+- **Each time the cache is written, it costs 2× the normal input price** instead of 1.25×. Reading from it costs
+  the same either way, and every turn that reads it keeps it alive for another hour.
+- **It pays off if you often pause between 5 minutes and an hour** (making tea, reading the rules, thinking about
+  your next move), because the turn after the pause reads the story from cache instead of paying full price.
+- **It doesn't help** if you play in quick turns (the 5-minute cache already stays warm) or take breaks longer
+  than an hour (both caches have expired).
+
+It only applies to a Claude API key: Claude Code manages its own caching, and Gemini's cache is automatic. The cost
+readout in the top bar includes the higher write price.

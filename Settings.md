@@ -37,6 +37,7 @@ one and why.
 |---|---|---|
 | `model` | Claude API key: `claude-opus-5-5`; Claude Code: its own default; Gemini: `gemini-4-hydrogen` | Which model tells the story. A Claude model name only applies to Claude, and a `gemini-` one only to Gemini. Cheaper: `"claude-sonnet-5-5"` or `"gemini-3.8-flash"` |
 | `effort` | `"low"` | How much thought the GM puts into each reply: `"low"`, `"medium"` or `"high"` (also `"xhigh"` and `"max"` on Claude). More is slower and costs more |
+| `long_cache` | `false` | With a Claude API key: `true` keeps Claude's cache for an hour instead of 5 minutes, so turns after a pause of 5 to 60 minutes cost less. Each cache write costs 2× the input price instead of 1.25×, so it only pays off if you often pause that long (see [Costs and limits](Costs-and-limits#the-hour-long-cache-long_cache)) |
 | `language` | your computer's language | The language the GM tells the story in, e.g. `"Spanish"`. The GM also switches if you write in another language. The game's own screens and commands stay in English |
 | `backend` | `"gemini"` if you picked Gemini; otherwise a Claude API key if there is one, then Claude Code | Which GM, and how the game reaches it: `"gemini"`, `"api"` (a Claude API key) or `"cli"` (your Claude Code login) |
 | `saves` | your saves folder (below) | Where games are saved: any folder, e.g. `"~/Games/quill-and-dice"` |
