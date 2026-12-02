@@ -102,8 +102,9 @@ what to expect: speed, your GPU, and models trained for D&D.
 
 ## Switching GM
 
-- **Change your GM** with the `backend` setting: `"gemini"`, `"local"`, or for Claude `"cli"` (Claude Code) or
-  `"api"` (a key). See [Settings](Settings).
+- **Change your GM** in the game with `/switchgm`: it asks the same question as the first start. For Claude it
+  uses your API key if you have one, otherwise your Claude Code login. You can also set `backend` in the
+  [Settings](Settings): `"gemini"`, `"local"`, or for Claude `"cli"` (Claude Code) or `"api"` (a key).
 - **A story keeps the GM it was started with**, which remembers it. If that GM stops working (say you log out of
   Claude Code) or you switch, the story moves to the new GM, which gets a recap of the story so far and picks up
   where you left off. The game tells you when this happens.
