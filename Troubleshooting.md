@@ -5,8 +5,9 @@
 Right after installing, open a **new** terminal window. If it's still not found, run `uv tool update-shell` once,
 then open a new window again.
 
-For a git copy, activate its virtual environment first (`source .venv/bin/activate`, or on Windows
-`.venv\Scripts\activate`), then type `quill`.
+For a git copy, activate its virtual environment first (`source .venv/bin/activate`), then type `quill`. On Windows,
+start it with `.venv\Scripts\quill` from the game's folder instead: PowerShell blocks `activate` with "running
+scripts is disabled on this system".
 
 ## The GM is offline
 
