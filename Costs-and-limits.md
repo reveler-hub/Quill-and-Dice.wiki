@@ -62,7 +62,7 @@ it comes back. Choose Retry once it's back.
 - **Too fast** (free key): the game waits and tries again by itself; you only see a popup if that fails twice.
 - **Busy**: the game moves down to the next model. If every model is busy, wait a minute and Retry.
 
-## Ways to spend less API credits
+## Ways to make your usage last longer
 
 - Pick a cheaper model in the [Settings](Settings): `"claude-sonnet-5-5"` or `"gemini-3.8-flash"`.
 - Keep `effort` at `"low"`.
