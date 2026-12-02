@@ -30,6 +30,9 @@ For example, Qwen3 8B on an RTX 2060 (6 GB) is split across the GPU and the CPU:
 1 to 3 minutes, and one turn in a fight (standing up, Action Surge, then an attack) took about 12 minutes. Qwen3 4B
 fits on that card entirely, so it's faster.
 
+Played with a local model? Please tell us how it went, and on what computer, in
+[this issue](https://github.com/reveler-hub/Quill-and-Dice/issues/1).
+
 ## If the model seems to ignore the rules
 
 - **A yellow note says it "sees only part of the GM's instructions":** its memory window is too small, so the start
@@ -46,5 +49,6 @@ Models trained for D&D or roleplay (Wayfarer, Mistral Nemo roleplay models and t
 hardware for it wasn't available. They may not work well if they have their own game tools or dice rules built in,
 because the game expects the GM to use only its actions.
 
-If you can run one and are willing to test it, please tell us how it went in an issue. If such a model tries to use
+If you can run one and are willing to test it, please tell us how it went in
+[this issue](https://github.com/reveler-hub/Quill-and-Dice/issues/2). If such a model tries to use
 its own tools, a rule could be added to the GM's instructions telling it to use only the game's.
