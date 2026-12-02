@@ -8,7 +8,9 @@ The GM is only asked for what needs imagination. Everything else happens on your
   instead of working them out.
 - **Caching.** Each turn re-sends the GM's instructions and the story so far, but the AI provider keeps a copy of
   what it saw last time and charges much less for it: about 5% of the normal price on Claude, and 5 to 10% on
-  Gemini (where it's "best effort": usually about half of each request).
+  Gemini (where it's "best effort": usually about half of each request). A local model has no bill, so there's
+  nothing to save, but Ollama, LM Studio and llama.cpp keep a copy too while the model stays loaded, so each turn
+  they only read what's new, and reply sooner.
 - **Only what changed.** Your character sheet is sent once and again only when it changes (a level-up, new gear).
 - **One message per round of a fight.** Attacks and spells made with commands are held until you end your turn
   (`/end` or F2), and the whole round, every enemy's turn included, goes to the GM in one message.
@@ -30,6 +32,7 @@ and change from time to time.
 | Gemini 3.8 Flash (paid key) | 1 cent | Google's Flash prices double on 1 January 2027 |
 | Gemini Flash-Lite (paid key) | Under half a cent | |
 | Gemini (free key) | Nothing | About 20 requests a day per model |
+| A local model | Nothing | Runs on your own computer, but *might be* slower (see [Local Models](Local-Models)) |
 
 A turn with a dice roll or a game action takes an extra request or two, so it costs a little more than one with
 only talking. In a live test, 13 turns on Claude Opus with 3 recaps cost about $0.29.

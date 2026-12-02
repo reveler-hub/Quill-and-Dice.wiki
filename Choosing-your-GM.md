@@ -3,14 +3,14 @@
 The GM (Game Master) is the AI that tells the story, plays everyone you meet and decides what happens. The game
 itself does every roll and sum, so whichever GM you pick, the rules and dice work the same.
 
-The first time you start the game, it asks **"Which GM do you want to use?"**: Claude or Gemini.
+The first time you start the game, it asks **"Which GM do you want to use?"**: Claude, Gemini or a local model.
 
-| | Claude | Gemini |
-|---|---|---|
-| Made by | Anthropic | Google |
-| What you need | A Claude plan with Claude Code, or a Claude API key | A Gemini API key |
-| Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits |
-| Storytelling | The strongest | Good; the smaller models are simpler |
+| | Claude | Gemini | Local model |
+|---|---|---|---|
+| Made by | Anthropic | Google | Various (Qwen, Llama, …) |
+| What you need | A Claude plan with Claude Code, or a Claude API key | A Gemini API key | A model running on your computer, or another one at home |
+| Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits | Yes, always |
+| Storytelling | The strongest | Good; the smaller models are simpler | Depends on the model; slow on ordinary computers |
 
 You can change your mind later: see [Switching GM](#switching-gm).
 
@@ -93,10 +93,17 @@ means a free key keeps playing longer.
 
 To start lower (cheaper on a paid key), set `model = "gemini-3.8-flash"` in the [Settings](Settings).
 
+## Local models
+
+Run a model yourself with Ollama, LM Studio or llama.cpp, then pick **A local model** on the first start, or type
+`/local`, and give the game its address and name. The steps are in the
+[README](https://github.com/reveler-hub/Quill-and-Dice#choose-your-gm), and [Local Models](Local-Models) explains
+what to expect: speed, your GPU, and models trained for D&D.
+
 ## Switching GM
 
-- **Change your GM** with the `backend` setting: `"gemini"`, or for Claude `"cli"` (Claude Code) or `"api"` (a
-  key). See [Settings](Settings).
+- **Change your GM** with the `backend` setting: `"gemini"`, `"local"`, or for Claude `"cli"` (Claude Code) or
+  `"api"` (a key). See [Settings](Settings).
 - **A story keeps the GM it was started with**, which remembers it. If that GM stops working (say you log out of
   Claude Code) or you switch, the story moves to the new GM, which gets a recap of the story so far and picks up
   where you left off. The game tells you when this happens.

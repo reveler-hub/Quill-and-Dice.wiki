@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 - [Choosing your GM](Choosing-your-GM)
+- [Local Models](Local-Models)
 - [Costs and limits](Costs-and-limits)
 - [Commands](Commands)
 - [Settings](Settings)

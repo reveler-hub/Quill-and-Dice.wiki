@@ -41,10 +41,10 @@ and the game carries them out and tells it the result. For example:
 
 Each turn the GM gets your words, and, only when they've changed:
 
-- **your character sheet**: abilities, skills, senses, features, training and gear, so it picks the right skill
+- **Your character sheet**: abilities, skills, senses, features, training and gear, so it picks the right skill
   and knows what you can see;
-- **a short summary of the situation**: HP, conditions, the fight, quests and spell slots;
-- **what the game just did**: the results of the rolls and actions since its last message.
+- **A short summary of the situation**: HP, conditions, the fight, quests and spell slots;
+- **What the game just did**: the results of the rolls and actions since its last message.
 
 ## Remembering a long story
 
@@ -56,6 +56,9 @@ part is kept as it was:
 - **Claude with an API key**: after about 120 messages, keeping the latest 40. Claude Haiku writes the recap.
 - **Gemini**: after 40 of your turns, keeping the latest 10. Gemini Flash-Lite writes the recap.
 - **Claude Code**: Claude Code manages the length of its own conversation.
+- **A local model**: after 12 of your turns, keeping the latest 4. That's sooner than the others, because local
+  models usually have small memories. The same model writes the recap. How much it can hold at once is its memory
+  window, which you set in the program running it (see [Local Models](Local-Models)).
 
 The recap is written from what the GM said and the game reported, never from what a player only claimed.
 
