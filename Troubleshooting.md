@@ -19,7 +19,7 @@ The game still runs without a GM, and the story window says why. The usual reaso
 | You're not logged in to Claude Code | Quit, run `claude` in a terminal and log in, then start the game again |
 | The game is set to use Gemini, but there's no Gemini API key yet | `/apikey gemini` |
 | The game is set to use an API key, but there isn't one yet | `/apikey claude` |
-| The game is set to use a local model, but it isn't set up yet | `/local` |
+| The game is set to use a local model, but it isn't set up yet | `/switchgm`, then **A local model** |
 | The game was started without its virtual environment | (git copies) Quit and start it with the virtual environment's Python, as the note says |
 
 **Only have the Claude desktop app?** It isn't enough on its own: install the `claude` command too (see
@@ -43,11 +43,11 @@ Your game is saved either way, and nothing is lost.
 | Free Gemini key: today's limit is used up | Every Gemini model's free daily limit is used up; it resets at midnight Pacific time |
 | Free Gemini key: too fast | More than 5 requests in a minute; wait a minute, then Retry |
 | Gemini is busy / Claude is overloaded | The provider is very busy; wait a minute, then Retry |
-| Model not found | The model in your settings doesn't exist (any more): pick another in the [Settings](Settings). For a local model, download it (for Ollama, `ollama pull` and its name) or pick another with `/local` |
+| Model not found | The model in your settings doesn't exist (any more): pick another in the [Settings](Settings). For a local model, download it (for Ollama, `ollama pull` and its name) or pick another with `/switchgm` |
 | The GM got stuck | The GM took too many steps on one turn; what it did has happened, and Retry lets it carry on |
 | Couldn't reach Claude / Gemini | Check your internet connection, then Retry |
 | Couldn't reach the local model | Check the program running it (e.g. Ollama) is on, then Retry. It also says this if one request took over 10 minutes: try a smaller model |
-| This model can't use the game's actions | The local model doesn't support tools, which the GM needs: pick one that does, like Qwen3, and set it with `/local` |
+| This model can't use the game's actions | The local model doesn't support tools, which the GM needs: pick one that does, like Qwen3, and set it with `/switchgm` |
 | The local model ran into a problem | Often it ran out of memory: Retry, or pick a smaller model |
 
 See [Costs and limits](Costs-and-limits#when-it-runs-out) for more on running out.

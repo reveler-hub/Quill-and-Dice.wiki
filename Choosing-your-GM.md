@@ -95,8 +95,8 @@ To start lower (cheaper on a paid key), set `model = "gemini-3.8-flash"` in the 
 
 ## Local models
 
-Run a model yourself with Ollama, LM Studio or llama.cpp, then pick **A local model** on the first start, or type
-`/local`, and give the game its address and name. The steps are in the
+Run a model yourself with Ollama, LM Studio or llama.cpp, then pick **A local model** on the first start, or with
+`/switchgm`, and give the game its address and name. The steps are in the
 [README](https://github.com/reveler-hub/Quill-and-Dice#choose-your-gm), and [Local Models](Local-Models) explains
 what to expect: speed, your GPU, and models trained for D&D.
 
