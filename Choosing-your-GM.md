@@ -57,6 +57,7 @@ The credit renews each month and doesn't roll over. Free and Pro plans don't inc
 https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers
 
 ## Gemini
+Note: Google doesn't want third-party apps offering a way to sign in to Gemini with your Google account, so an API key is the only option.
 
 Gemini uses an API key from Google AI Studio.
 
