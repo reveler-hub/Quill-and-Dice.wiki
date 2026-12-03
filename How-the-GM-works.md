@@ -26,6 +26,9 @@ and the game carries them out and tells it the result. For example:
   game to make that attack or use that potion, with the same rules as the commands.
 - **Change the world**: move you to a new place, pass time, add a quest, give or take items and gold, award XP,
   let a companion join you, or rest.
+- **Note how someone feels about you**: Friendly, Indifferent or Hostile, and why. The game keeps it, so it
+  lasts however long the story gets, and applies it when you try to persuade, trick or intimidate them
+  (Advantage if they're Friendly, Disadvantage if they're Hostile).
 
 ## Why it can't cheat (or be talked into it)
 

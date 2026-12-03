@@ -26,6 +26,7 @@ Commands run on your computer: they're instant, free, and work even when the GM 
 | `/end` | End your turn in a fight |
 | `/rules advantage` | Explain a rule, condition or weapon mastery. `/rules` on its own lists every topic |
 | `/spells` | Your spells and spell slots |
+| `/people` | How the people you've met feel about you (Friendly, Indifferent or Hostile), and why |
 | `/learn` | Pick the spells you're owed after levelling up |
 | `/swap cure wounds for entangle` | Cleric or ranger: change a prepared spell after a long rest |
 | `/copy spell scroll (fireball)` | Wizard: copy a scroll into your spellbook (2 hours and 50 GP per spell level) |
