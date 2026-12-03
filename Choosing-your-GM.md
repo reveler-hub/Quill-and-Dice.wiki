@@ -8,7 +8,7 @@ The first time you start the game, it asks **"Which GM do you want to use?"**: C
 | | Claude | Gemini | Local model |
 |---|---|---|---|
 | Made by | Anthropic | Google | Various (Qwen, Llama, …) |
-| What you need | A Claude plan with Claude Code, or a Claude API key | A Gemini API key | A model running on your computer, or another one at home |
+| What you need | A Claude plan with the Claude CLI, or a Claude API key | A Gemini API key | A model running on your computer, or another one at home |
 | Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits | Yes, always |
 | Storytelling | The strongest | Good; the smaller models are simpler | Depends on the model; slow on ordinary computers |
 
@@ -18,21 +18,21 @@ You can change your mind later: see [Switching GM](#switching-gm).
 
 There are two ways to connect Claude. If both are there, a new story uses the API key.
 
-### With your Claude Code login (no key needed)
+### With your Claude CLI login (no key needed)
 
-If you have a Claude plan (Pro, Max, Ultra, Team), the game can use your Claude Code login. Turns count against
-your plan's usage limits, the same as using Claude Code yourself.
+If you have a Claude plan (Pro, Max, Ultra, Team), the game can use your Claude CLI login. Turns count against
+your plan's usage limits, the same as using the Claude CLI yourself.
 
 1. Install the `claude` command-line tool:
    - Linux and Mac: `curl -fsSL https://claude.ai/install.sh | bash`
    - Windows (PowerShell): `irm https://claude.ai/install.ps1 | iex`
 2. Open a **new** terminal window, type `claude`, and log in. Then type `/exit`.
-3. Start the game with `quill`. The top bar says **GM: Claude Code**.
+3. Start the game with `quill`. The top bar says **GM: Claude CLI**.
 
-**The Claude desktop app on its own isn't enough.** It keeps its own copy of Claude Code and its login to itself,
+**The Claude desktop app on its own isn't enough.** It keeps its own copy of the Claude CLI and its login to itself,
 so the game can't use it. Install the `claude` command as above, even if you already have the app.
 
-The GM is sandboxed: it can't use Claude Code's files, shell or web tools, and none of your Claude Code settings,
+The GM is sandboxed: it can't use the Claude CLI's files, shell or web tools, and none of your Claude CLI settings,
 hooks or MCP servers are loaded. It only gets the game's own actions.
 
 ### With a Claude API key
@@ -40,7 +40,7 @@ hooks or MCP servers are loaded. It only gets the game's own actions.
 An API key is paid per use, from your Claude API account (the Claude Console).
 
 1. Go to https://platform.claude.com, sign in, add credit, and make an API key (it starts with `sk-ant-`).
-2. Start the game. If Claude Code isn't set up, it asks for the key: paste it in. Otherwise type `/apikey claude`.
+2. Start the game. If the Claude CLI isn't set up, it asks for the key: paste it in. Otherwise type `/apikey claude`.
 3. The top bar shows the model (e.g. **GM: Opus 5.5**) and a running estimate of what you've spent.
 
 The key is kept in its own private file next to your settings (`api-key`), readable only by your account, and only
@@ -103,10 +103,10 @@ what to expect: speed, your GPU, and models trained for D&D.
 ## Switching GM
 
 - **Change your GM** in the game with `/switchgm`: it asks the same question as the first start. For Claude it
-  uses your API key if you have one, otherwise your Claude Code login. You can also set `backend` in the
-  [Settings](Settings): `"gemini"`, `"local"`, or for Claude `"cli"` (Claude Code) or `"api"` (a key).
+  uses your API key if you have one, otherwise your Claude CLI login. You can also set `backend` in the
+  [Settings](Settings): `"gemini"`, `"local"`, or for Claude `"cli"` (Claude CLI) or `"api"` (a key).
 - **A story keeps the GM it was started with**, which remembers it. If that GM stops working (say you log out of
-  Claude Code) or you switch, the story moves to the new GM, which gets a recap of the story so far and picks up
+  Claude CLI) or you switch, the story moves to the new GM, which gets a recap of the story so far and picks up
   where you left off. The game tells you when this happens.
 - **No GM at all?** The game still runs, with the GM offline, and tells you why and what to do. Commands like
   `/roll`, `/check` and `/rules` work without it.

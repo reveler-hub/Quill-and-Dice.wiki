@@ -27,7 +27,7 @@ and change from time to time.
 |---|---|---|
 | Claude Opus 5.5 (API key, the default) | 2 cents | $4 / $20 per million tokens in / out |
 | Claude Sonnet 5.5 (API key) | 1 cent | `model = "claude-sonnet-5-5"` |
-| Claude Code login | Nothing extra | Counts against your plan's usage limits |
+| Claude CLI login | Nothing extra | Counts against your plan's usage limits |
 | Gemini 4 Hydrogen (paid key) | 2 cents | The top of the Gemini ladder |
 | Gemini 3.8 Flash (paid key) | 1 cent | Google's Flash prices double on 1 January 2027 |
 | Gemini Flash-Lite (paid key) | Under half a cent | |
@@ -43,9 +43,9 @@ The game never loses your story: the game is saved, and the popup offers **Retry
 (your words go back in the box, so nothing has to be typed again). Commands like `/roll` and `/rules` keep
 working.
 
-### Claude Code login
+### Claude CLI login
 
-Your plan's usage limit is reached: the popup says **"Usage limit reached"** and, when Claude Code says, the time
+Your plan's usage limit is reached: the popup says **"Usage limit reached"** and, when the Claude CLI says, the time
 it comes back. Choose Retry once it's back.
 
 ### Claude API key
@@ -83,5 +83,5 @@ With a Claude API key, you can choose to have Claude keep its cache for **an hou
 - **It doesn't help** if you play in quick turns (the 5-minute cache already stays warm) or take breaks longer
   than an hour (both caches have expired).
 
-It only applies to a Claude API key: Claude Code manages its own caching, and Gemini's cache is automatic. The cost
+It only applies to a Claude API key: the Claude CLI manages its own caching, and Gemini's cache is automatic. The cost
 readout in the top bar includes the higher write price.

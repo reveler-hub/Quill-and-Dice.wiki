@@ -15,8 +15,8 @@ The game still runs without a GM, and the story window says why. The usual reaso
 
 | The note says | What to do |
 |---|---|
-| There's no API key, and Claude Code isn't installed | Install the `claude` command and log in, or add a key with `/apikey` (see [Choosing your GM](Choosing-your-GM)) |
-| You're not logged in to Claude Code | Quit, run `claude` in a terminal and log in, then start the game again |
+| There's no API key, and the Claude CLI isn't installed | Install the `claude` command and log in, or add a key with `/apikey` (see [Choosing your GM](Choosing-your-GM)) |
+| You're not logged in to the Claude CLI | Quit, run `claude` in a terminal and log in, then start the game again |
 | The game is set to use Gemini, but there's no Gemini API key yet | `/apikey gemini` |
 | The game is set to use an API key, but there isn't one yet | `/apikey claude` |
 | The game is set to use a local model, but it isn't set up yet | `/switchgm`, then **A local model** |
