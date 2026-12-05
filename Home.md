@@ -18,7 +18,7 @@ has the longer explanations.
 
 ## The short version
 
-1. Install the game (see the README) and type `quill`.
+1. Download or install the game (see the README) and start it.
 2. Pick your GM: Claude, Gemini or a local model.
 3. Pick a hero, give them a name, and type what you do: "I walk into the tavern and look for work."
 

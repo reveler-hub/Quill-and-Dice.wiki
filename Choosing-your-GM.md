@@ -25,9 +25,10 @@ your plan's usage limits, the same as using the Claude CLI yourself.
 
 1. Install the `claude` command-line tool:
    - Linux and Mac: `curl -fsSL https://claude.ai/install.sh | bash`
+   - Mac with Homebrew: `brew install --cask claude-code`
    - Windows (PowerShell): `irm https://claude.ai/install.ps1 | iex`
 2. Open a **new** terminal window, type `claude`, and log in. Then type `/exit`.
-3. Start the game with `quill`. The top bar says **GM: Claude CLI**.
+3. Start the game (type `quill`, or double-click the download). The top bar says **GM: Claude CLI**.
 
 **The Claude desktop app on its own isn't enough.** It keeps its own copy of the Claude CLI and its login to itself,
 so the game can't use it. Install the `claude` command as above, even if you already have the app.
@@ -96,10 +97,20 @@ To start lower (cheaper on a paid key), set `model = "gemini-3.8-flash"` in the 
 
 ## Local models
 
-Run a model yourself with Ollama, LM Studio or llama.cpp, then pick **A local model** on the first start, or with
-`/switchgm`, and give the game its address and name. The steps are in the
-[README](https://github.com/reveler-hub/Quill-and-Dice#choose-your-gm), and [Local Models](Local-Models) explains
-what to expect: speed, your GPU, and models trained for D&D.
+Play with a model running on your own computer, or another one at home. It's free and private.
+
+1. If you don't have one yet, install a model that fits your computer or server, the way you prefer: Ollama, LM
+   Studio or llama.cpp. With Ollama, for example: `ollama pull qwen3:8b`.
+2. Set these environment variables on the computer running it, then restart the program (Ollama shown):
+   - `OLLAMA_CONTEXT_LENGTH=16384` gives the model enough memory for the GM's instructions and your story.
+   - `OLLAMA_HOST=0.0.0.0`, only if the model runs on another computer: it lets your network reach it (also allow
+     port 11434 through that computer's firewall, and keep it on your home network).
+3. Start the game: the first time, pick **A local model** when it asks which GM you want; if you've played
+   before, type `/switchgm` in the game and pick **A local model**.
+   Give it the address (`http://localhost:11434/v1`, or the other computer's, like `http://192.168.1.50:11434/v1`)
+   and the model's name (like `qwen3:8b`).
+
+[Local Models](Local-Models) explains what to expect: speed, your GPU, and models trained for D&D.
 
 ## Switching GM
 
@@ -109,5 +120,7 @@ what to expect: speed, your GPU, and models trained for D&D.
 - **A story keeps the GM it was started with**, which remembers it. If that GM stops working (say you log out of
   Claude CLI) or you switch, the story moves to the new GM, which gets a recap of the story so far and picks up
   where you left off. The game tells you when this happens.
+- **Your keys:** type `/apikey` to add or replace the key for the GM you're using (`/apikey claude` or
+  `/apikey gemini` to pick), or `/apikey forget` to remove it.
 - **No GM at all?** The game still runs, with the GM offline, and tells you why and what to do. Commands like
   `/roll`, `/check` and `/rules` work without it.

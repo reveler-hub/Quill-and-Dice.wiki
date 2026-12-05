@@ -23,7 +23,7 @@ The game still runs without a GM, and the story window says why. The usual reaso
 | The game was started without its virtual environment | (git copies) Quit and start it with the virtual environment's Python, as the note says |
 
 **Only have the Claude desktop app?** It isn't enough on its own: install the `claude` command too (see
-[Choosing your GM](Choosing-your-GM#with-your-claude-code-login-no-key-needed)).
+[Choosing your GM](Choosing-your-GM#with-your-claude-cli-login-no-key-needed)).
 
 ## A popup says the GM couldn't answer
 

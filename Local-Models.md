@@ -1,8 +1,8 @@
 # Local Models
 
 You can play with a model running on your own computer, or on another computer at home, instead of Claude or
-Gemini. It's free and private: your story never leaves your network. The setup steps are in the
-[README](https://github.com/reveler-hub/Quill-and-Dice#choose-your-gm); this page explains what to expect.
+Gemini. It's free and private: your story never leaves your network. The setup steps are in
+[Choosing your GM](Choosing-your-GM#local-models); this page explains what to expect.
 
 ## Smaller models work, but take longer
 
