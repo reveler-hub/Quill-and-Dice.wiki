@@ -58,6 +58,7 @@ part is kept as it was:
 
 - **Claude with an API key**: after about 120 messages, keeping the latest 40. Claude Haiku writes the recap.
 - **Gemini**: after 40 of your turns, keeping the latest 10. Gemini Flash-Lite writes the recap.
+- **ChatGPT**: after 40 of your turns, keeping the latest 10. The same model writes the recap, from your plan.
 - **Claude CLI**: the Claude CLI manages the length of its own conversation.
 - **A local model**: after 12 of your turns, keeping the latest 4. That's sooner than the others, because local
   models usually have small memories. The same model writes the recap. How much it can hold at once is its memory

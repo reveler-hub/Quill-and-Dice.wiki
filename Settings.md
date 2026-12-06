@@ -35,11 +35,11 @@ one and why.
 
 | Setting | Default | What it does |
 |---|---|---|
-| `model` | Claude API key: `claude-opus-5-5`; Claude CLI: its own default; Gemini: `gemini-4-hydrogen` | Which model tells the story. A Claude model name only applies to Claude, and a `gemini-` one only to Gemini. Cheaper: `"claude-sonnet-5-5"` or `"gemini-3.8-flash"` |
+| `model` | Claude API key: `claude-opus-5-5`; Claude CLI: its own default; Gemini: `gemini-4-hydrogen`; ChatGPT: the first model OpenAI lists for your plan | Which model tells the story. A Claude model name only applies to Claude, a `gemini-` one only to Gemini, and a `gpt-` one only to ChatGPT. Cheaper: `"claude-sonnet-5-5"` or `"gemini-3.8-flash"` |
 | `effort` | `"low"` | How much thought the GM puts into each reply: `"low"`, `"medium"` or `"high"` (also `"xhigh"` and `"max"` on Claude). More is slower and costs more |
 | `long_cache` | `false` | With a Claude API key: `true` keeps Claude's cache for an hour instead of 5 minutes, so turns after a pause of 5 to 60 minutes cost less. Each cache write costs 2× the input price instead of 1.25×, so it only pays off if you often pause that long (see [Costs and limits](Costs-and-limits#the-hour-long-cache-long_cache)) |
 | `language` | Your computer's language | The language the GM tells the story in, e.g. `"Spanish"`. The GM also switches if you write in another language. The game's own screens and commands stay in English |
-| `backend` | `"gemini"` or `"local"` if you picked them; otherwise a Claude API key if there is one, then the Claude CLI | Which GM, and how the game reaches it: `"gemini"`, `"local"`, `"api"` (a Claude API key) or `"cli"` (your Claude CLI login) |
+| `backend` | `"gemini"`, `"chatgpt"` or `"local"` if you picked them; otherwise a Claude API key if there is one, then the Claude CLI | Which GM, and how the game reaches it: `"gemini"`, `"chatgpt"`, `"local"`, `"api"` (a Claude API key) or `"cli"` (your Claude CLI login) |
 | `local_url` | `http://localhost:11434/v1` | Where your local model runs, ending in /v1 (see [Local Models](Local-Models)). `/switchgm` sets it |
 | `local_model` | none | Your local model's name, e.g. `"qwen3:8b"`. `/switchgm` sets it |
 | `saves` | Your saves folder (below) | Where games are saved: any folder, e.g. `"~/Games/quill-and-dice"` |

@@ -3,14 +3,14 @@
 The GM (Game Master) is the AI that tells the story, plays everyone you meet and decides what happens. The game
 itself does every roll and sum, so whichever GM you pick, the rules and dice work the same.
 
-The first time you start the game, it asks **"Which GM do you want to use?"**: Claude, Gemini or a local model.
+The first time you start the game, it asks **"Which GM do you want to use?"**: Claude, Gemini, ChatGPT or a local model.
 
-| | Claude | Gemini | Local model |
-|---|---|---|---|
-| Made by | Anthropic | Google | Various (Qwen, Llama, …) |
-| What you need | A Claude plan with the Claude CLI, or a Claude API key | A Gemini API key | A model running on your computer, or another one at home |
-| Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits | Yes, always |
-| Storytelling | The strongest | Good; the smaller models are simpler | Depends on the model; slow on ordinary computers |
+| | Claude | Gemini | ChatGPT | Local model |
+|---|---|---|---|---|
+| Made by | Anthropic | Google | OpenAI | Various (Qwen, Llama, …) |
+| What you need | A Claude plan with the Claude CLI, or a Claude API key | A Gemini API key | A ChatGPT Go, Plus, Pro or Business plan | A model running on your computer, or another one at home |
+| Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits | No (ChatGPT Free can't be used) | Yes, always |
+| Storytelling | The strongest | Good; the smaller models are simpler | Good, and keeps to the rules | Depends on the model; slow on ordinary computers |
 
 You can change your mind later: see [Switching GM](#switching-gm).
 
@@ -95,6 +95,34 @@ means a free key keeps playing longer.
 
 To start lower (cheaper on a paid key), set `model = "gemini-3.8-flash"` in the [Settings](Settings).
 
+## ChatGPT
+
+Sign in with your ChatGPT account, and your plan pays for the GM: no API key needed. It needs a **Go, Plus, Pro
+or Business** plan; ChatGPT Free can't be used. **For players 18 and over:** OpenAI's rules don't allow violent
+content for anyone younger, and adventures have fights.
+
+1. Start the game and pick **ChatGPT** (if you've played before, type `/switchgm` and pick it), then
+   **Continue with ChatGPT**.
+2. Your browser opens ChatGPT. Sign in, and allow Quill & Dice to use your ChatGPT plan. (On ChatGPT Free, it
+   says "A required permission is unavailable" and you can't continue.)
+3. Back in the game, a note says you're using your ChatGPT plan. The top bar shows the model, e.g. **GM:
+   GPT-6.2-Sol · your ChatGPT plan**.
+
+- **Turns count toward your plan's usage limits**, like using ChatGPT itself. You can see your usage, and set a
+  limit for Quill & Dice, at https://chatgpt.com/settings/usage.
+- **The login stays on your computer**, in its own private file next to your settings (`chatgpt-login`), readable
+  only by your account. The game never sees your password. The login renews itself while you play; you only
+  sign in again if you haven't played for 30 days.
+- **`/signout`** signs the game out: it cancels the login at OpenAI and forgets it here.
+- **The model:** the game uses the first model OpenAI lists for your plan. To pick another, set its name in the
+  [Settings](Settings), e.g. `model = "gpt-6.2-astra"` (a `gpt-` name only applies to ChatGPT).
+- **An OpenAI API key** (from platform.openai.com) isn't supported yet. A key isn't a ChatGPT login: it pays from
+  its own prepaid credit, not your plan.
+
+OpenAI's own page explains which plans work, the limits and the settings:
+https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites. Quill & Dice is
+not made or endorsed by OpenAI.
+
 ## Local models
 
 Play with a model running on your own computer, or another one at home. It's free and private.
@@ -116,10 +144,10 @@ Play with a model running on your own computer, or another one at home. It's fre
 
 - **Change your GM** in the game with `/switchgm`: it asks the same question as the first start. For Claude it
   uses your API key if you have one, otherwise your Claude CLI login. You can also set `backend` in the
-  [Settings](Settings): `"gemini"`, `"local"`, or for Claude `"cli"` (Claude CLI) or `"api"` (a key).
+  [Settings](Settings): `"gemini"`, `"chatgpt"`, `"local"`, or for Claude `"cli"` (Claude CLI) or `"api"` (a key).
 - **A story keeps the GM it was started with**, which remembers it. If that GM stops working (say you log out of
-  Claude CLI) or you switch, the story moves to the new GM, which gets a recap of the story so far and picks up
-  where you left off. The game tells you when this happens.
+  Claude CLI, or sign out of ChatGPT) or you switch, the story moves to the new GM, which gets a recap of the
+  story so far and picks up where you left off. The game tells you when this happens.
 - **Your keys:** type `/apikey` to add or replace the key for the GM you're using (`/apikey claude` or
   `/apikey gemini` to pick), or `/apikey forget` to remove it.
 - **No GM at all?** The game still runs, with the GM offline, and tells you why and what to do. Commands like

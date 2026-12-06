@@ -35,7 +35,8 @@ Commands run on your computer: they're instant, free, and work even when the GM 
 | `/load` | Switch between saved games |
 | `/settings` | Where the settings file is, and what each setting is now |
 | `/apikey` | Add or replace the key for your GM. `/apikey claude` or `/apikey gemini` picks which; `/apikey forget` removes it |
-| `/switchgm` | Change the GM: Claude, Gemini or a local model (also to set up or change a local model, see [Local Models](Local-Models)). The story carries on with the new one |
+| `/signout` | Sign the game out of ChatGPT: it cancels the login at OpenAI and forgets it here |
+| `/switchgm` | Change the GM: Claude, Gemini, ChatGPT or a local model (also to set up or change a local model, see [Local Models](Local-Models)). The story carries on with the new one |
 | `/help`, `/help combat` | The command lists |
 
 ## Combat shortcuts

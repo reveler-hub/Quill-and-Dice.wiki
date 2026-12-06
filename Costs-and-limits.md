@@ -32,6 +32,7 @@ and change from time to time.
 | Gemini 3.8 Flash (paid key) | 1 cent | Google's Flash prices double on 1 January 2027 |
 | Gemini Flash-Lite (paid key) | Under half a cent | |
 | Gemini (free key) | Nothing | About 20 requests a day per model |
+| ChatGPT plan | Nothing extra | Counts against your plan's usage limits (Go, Plus, Pro or Business) |
 | A local model | Nothing | Runs on your own computer, but *might be* slower (see [Local Models](Local-Models)) |
 
 A turn with a dice roll or a game action takes an extra request or two, so it costs a little more than one with
@@ -54,6 +55,12 @@ it comes back. Choose Retry once it's back.
 - **Monthly spending cap reached**: the GM can't answer until the cap resets (or you raise it).
 - **Too many requests**: wait a minute, then Retry.
 - **Max, Ultra or Team credit used up**: it renews next month (it doesn't roll over).
+
+### ChatGPT plan
+
+- **ChatGPT usage limit reached**: your plan's usage (or a limit you set for the game) is used up for now. The
+  popup links to https://chatgpt.com/settings/usage, which shows when it comes back; then Retry.
+- **ChatGPT is busy**: wait a minute, then Retry.
 
 ### Gemini key
 

@@ -19,6 +19,8 @@ The game still runs without a GM, and the story window says why. The usual reaso
 | You're not logged in to the Claude CLI | Quit, run `claude` in a terminal and log in, then start the game again |
 | The game is set to use Gemini, but there's no Gemini API key yet | `/apikey gemini` |
 | The game is set to use an API key, but there isn't one yet | `/apikey claude` |
+| The game is set to use ChatGPT, but you're not signed in | `/switchgm`, then **ChatGPT**, and sign in |
+| You're signed in, but Quill & Dice wasn't allowed to use your ChatGPT plan | Sign in again with `/switchgm` and allow it to use your plan (it needs Go, Plus, Pro or Business) |
 | The game is set to use a local model, but it isn't set up yet | `/switchgm`, then **A local model** |
 | The game was started without its virtual environment | (git copies) Quit and start it with the virtual environment's Python, as the note says |
 
@@ -41,11 +43,14 @@ Your game is saved either way, and nothing is lost.
 | Out of API credit / Monthly spending cap reached | Add credit, or wait for the cap to reset |
 | API key not accepted / Gemini key not accepted | The key has a typo or was turned off: Ok, then `/apikey` to replace it |
 | Free Gemini key: today's limit is used up | Every Gemini model's free daily limit is used up; it resets at midnight Pacific time |
+| Your ChatGPT plan can't be used here | It needs Go, Plus, Pro or Business; ChatGPT Free can't be used |
+| ChatGPT usage limit reached | Your plan's usage is used up for now; https://chatgpt.com/settings/usage says when it comes back |
+| Signed out of ChatGPT | The login ran out or was cancelled: `/switchgm`, then **ChatGPT**, and sign in again |
 | Free Gemini key: too fast | More than 5 requests in a minute; wait a minute, then Retry |
-| Gemini is busy / Claude is overloaded | The provider is very busy; wait a minute, then Retry |
+| Gemini / ChatGPT is busy, Claude is overloaded | The provider is very busy; wait a minute, then Retry |
 | Model not found | The model in your settings doesn't exist (any more): pick another in the [Settings](Settings). For a local model, download it (for Ollama, `ollama pull` and its name) or pick another with `/switchgm` |
 | The GM got stuck | The GM took too many steps on one turn; what it did has happened, and Retry lets it carry on |
-| Couldn't reach Claude / Gemini | Check your internet connection, then Retry |
+| Couldn't reach Claude / Gemini / ChatGPT | Check your internet connection, then Retry |
 | Couldn't reach the local model | Check the program running it (e.g. Ollama) is on, then Retry. It also says this if one request took over 10 minutes: try a smaller model |
 | This model can't use the game's actions | The local model doesn't support tools, which the GM needs: pick one that does, like Qwen3, and set it with `/switchgm` |
 | The local model ran into a problem | Often it ran out of memory: Retry, or pick a smaller model |
