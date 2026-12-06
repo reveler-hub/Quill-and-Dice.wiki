@@ -1,6 +1,6 @@
 # Quill & Dice wiki
 
-Quill & Dice is a single-player fantasy roleplaying game in your terminal, with an AI (Claude, Gemini or a local model) as the
+Quill & Dice is a single-player fantasy roleplaying game in your browser or terminal, with an AI (Claude, Gemini or a local model) as the
 Game Master. The [README](https://github.com/reveler-hub/Quill-and-Dice) gets you installed and playing; this wiki
 has the longer explanations.
 
