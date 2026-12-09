@@ -8,12 +8,13 @@ talked into things. So the work is split:
 | On your computer (instant, free) | The GM |
 |---|---|
 | Every dice roll, advantage and disadvantage, critical hits | The story and narration |
-| HP, damage, healing, death saves | Which checks to ask for, and how hard (the DC) |
+| HP, damage, healing, death saves (one a turn while you're dying) | Which checks to ask for, and how hard (the DC) |
 | Attacks, AC, spells, spell slots, concentration | Which monsters show up |
 | Weapon mastery, sneak attack, class and species features | When enemies flee or surrender |
 | Grapples, shoves, hiding, potions, thrown flasks | Loot, quests, and XP for clever play |
 | Initiative, turn order, and every monster's turn | Playing everyone you meet |
 | Inventory, gold, XP, levelling up, rests, conditions | |
+| How each fight ended, in your quest diary | The rest of your quest diary |
 
 ## The GM's actions
 
@@ -25,10 +26,17 @@ and the game carries them out and tells it the result. For example:
 - **Do what you describe**: when you say "I swing my axe at the goblin" or "I drink my potion", the GM asks the
   game to make that attack or use that potion, with the same rules as the commands.
 - **Change the world**: move you to a new place, pass time, add a quest, give or take items and gold, award XP,
-  let a companion join you, or rest.
+  let a companion join you, or rest. Items the game has no rules for, like a map, a letter or a key, can come with
+  a short line on what they are, shown in `/inventory`.
 - **Note how someone feels about you**: Friendly, Indifferent or Hostile, and why. The game keeps it, so it
   lasts however long the story gets, and applies it when you try to persuade, trick or intimidate them
-  (Advantage if they're Friendly, Disadvantage if they're Hostile).
+  (Advantage if they're Friendly, Disadvantage if they're Hostile). It also notes their pronouns, so they stay the
+  same from scene to scene.
+- **Keep your quest diary**: a sentence in `/quests` when you find a clue, a name or a place. The game adds how each
+  fight ended: who you fought, and whether you won, knocked them out, they fled or surrendered, or you ran.
+- **Help you when you're dying**: at 0 HP you make one death save each turn, and in between the GM tells what
+  happens. If someone is really there, a friend or an enemy who wants you alive, the GM can have them stop the
+  bleeding.
 
 ## Why it can't cheat (or be talked into it)
 
