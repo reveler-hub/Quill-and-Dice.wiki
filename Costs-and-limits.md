@@ -33,6 +33,9 @@ and change from time to time.
 | Gemini Flash-Lite (paid key) | Under half a cent | |
 | Gemini (free key) | Nothing | About 20 requests a day per model |
 | ChatGPT plan | Nothing extra | Counts against your plan's usage limits (Go, Plus, Pro or Business) |
+| OpenRouter, DeepSeek V4 Flash | Under a tenth of a cent | In a live test, 14 turns with a fight and rolls cost under 1 cent |
+| OpenRouter, Claude Sonnet 5.5 | Several cents | The game's guess is about 7 cents before caching |
+| OpenRouter, free models | Nothing | A few turns a day, and often busy |
 | A local model | Nothing | Runs on your own computer, but *might be* slower (see [Local Models](Local-Models)) |
 
 A turn with a dice roll or a game action takes an extra request or two, so it costs a little more than one with
@@ -62,6 +65,14 @@ it comes back. Choose Retry once it's back.
   popup links to https://chatgpt.com/settings/usage, which shows when it comes back; then Retry.
 - **ChatGPT is busy**: wait a minute, then Retry.
 
+### OpenRouter key
+
+- **Out of credit**: add credit on OpenRouter's Credits page, or pick a free model with `/switchgm`, then Retry.
+- **The key's spending limit is reached**: the key turns down requests until you raise its limit on OpenRouter's
+  Keys page.
+- **OpenRouter says to wait**: too many turns in a short time, a free model's daily limit, or the company running
+  the model is busy. Wait a little and Retry, or pick another model with `/switchgm`.
+
 ### Gemini key
 
 - **A model's free daily limit is used up**: the game moves down to the next model by itself and tells you.
@@ -71,7 +82,8 @@ it comes back. Choose Retry once it's back.
 
 ## Ways to make your usage last longer
 
-- Pick a cheaper model in the [Settings](Settings): `"claude-sonnet-5-5"` or `"gemini-3.8-flash"`.
+- Pick a cheaper model in the [Settings](Settings): `"claude-sonnet-5-5"` or `"gemini-3.8-flash"`, or a cheap
+  OpenRouter model like DeepSeek V4 Flash.
 - Keep `effort` at `"low"`.
 - Use the free shortcuts in fights (`/attack`, `/cast`, then `/end`): they cost no GM request until the round
   ends. See [Commands](Commands#combat-shortcuts).

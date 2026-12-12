@@ -3,14 +3,15 @@
 The GM (Game Master) is the AI that tells the story, plays everyone you meet and decides what happens. The game
 itself does every roll and sum, so whichever GM you pick, the rules and dice work the same.
 
-The first time you start the game, it asks **"Which GM do you want to use?"**: Claude, Gemini, ChatGPT or a local model.
+The first time you start the game, it asks **"Which GM do you want to use?"**: Claude, Gemini, ChatGPT,
+OpenRouter or a local model.
 
-| | Claude | Gemini | ChatGPT | Local model |
-|---|---|---|---|---|
-| Made by | Anthropic | Google | OpenAI | Various (Qwen, Llama, …) |
-| What you need | A Claude plan with the Claude CLI, or a Claude API key | A Gemini API key | A ChatGPT Go, Plus, Pro or Business plan | A model running on your computer, or another one at home |
-| Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits | No (ChatGPT Free can't be used) | Yes, always |
-| Storytelling | The strongest | Good; the smaller models are simpler | Good, and keeps to the rules | Depends on the model; slow on ordinary computers |
+| | Claude | Gemini | ChatGPT | OpenRouter | Local model |
+|---|---|---|---|---|---|
+| Made by | Anthropic | Google | OpenAI | Many (DeepSeek, Claude, GPT, Gemini, …) | Various (Qwen, Llama, …) |
+| What you need | A Claude plan with the Claude CLI, or a Claude API key | A Gemini API key | A ChatGPT Go, Plus, Pro or Business plan | An OpenRouter API key | A model running on your computer, or another one at home |
+| Free option | No (but Max, Ultra and Team plans include API credit) | Yes, with tight daily limits | No (ChatGPT Free can't be used) | Yes, some models, with daily limits | Yes, always |
+| Storytelling | The strongest | Good; the smaller models are simpler | Good, and keeps to the rules | Depends on the model you pick | Depends on the model; slow on ordinary computers |
 
 You can change your mind later: see [Switching GM](#switching-gm).
 
@@ -117,11 +118,50 @@ content for anyone younger, and adventures have fights.
 - **The model:** the game uses the first model OpenAI lists for your plan. To pick another, set its name in the
   [Settings](Settings), e.g. `model = "gpt-6.2-astra"` (a `gpt-` name only applies to ChatGPT).
 - **An OpenAI API key** (from platform.openai.com) isn't supported yet. A key isn't a ChatGPT login: it pays from
-  its own prepaid credit, not your plan.
+  its own prepaid credit, not your plan. OpenAI's models can be used through [OpenRouter](#openrouter) instead.
 
 OpenAI's own page explains which plans work, the limits and the settings:
 https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites. Quill & Dice is
 not made or endorsed by OpenAI.
+
+## OpenRouter
+
+One OpenRouter key lets the GM use hundreds of AI models from many companies (DeepSeek, Claude, GPT, Gemini and
+more), paid as you go from credit you add. Nothing runs on your computer: the models run on their servers.
+
+1. Go to https://openrouter.ai, make an account, and add some credit (a few dollars goes a long way: see
+   [Costs and limits](Costs-and-limits)).
+2. Make an API key on OpenRouter's Keys page (it starts with `sk-or-`). **Give it a spending limit** when you
+   make it, say $5: then it can never spend more than that, whatever happens.
+3. Start the game and pick **OpenRouter** (if you've played before, type `/switchgm` and pick it), and paste the
+   key in. The game checks it with OpenRouter.
+4. Pick a model. Each one shows a rough guess of what a turn costs:
+
+   | Model | |
+   |---|---|
+   | Nemotron 3.5 Super (free) | Free, slower, with a daily limit |
+   | DeepSeek V4 Flash (the default) | Cheap, and good with the game's rules |
+   | DeepSeek V4 Pro | A better storyteller, still cheap |
+   | Claude Sonnet 5.5 | The strongest here, and dearer |
+
+   Or choose **Type another model** and give any name from OpenRouter's Models page, like
+   `deepseek/deepseek-v4-flash`. The game checks that it can use tools (the game's actions), which the GM needs.
+
+The top bar shows the model and what you've spent, e.g. **GM: deepseek/deepseek-v4-flash (OpenRouter) ·
+$0.01**. The spending comes from OpenRouter itself, so it's exact.
+
+- **The key** is kept in its own private file next to your settings (`openrouter-key`), readable only by your
+  account, and the game only ever sends it to OpenRouter. `/apikey openrouter` replaces it;
+  `/apikey openrouter forget` removes it.
+- **Free models** need no credit, but they only allow a few turns a day, are often busy (the game then says to
+  wait or pick another model), and the companies running them may keep what you send.
+- **Cheaper models are weaker GMs.** In testing, DeepSeek V4 Flash played well, but now and then it described
+  treasure without actually handing it over, so it never reached your inventory. The game's rules still hold:
+  a weaker model makes a poorer story, never wrong dice or free gold.
+- **Effort:** the game asks for `low` effort, whatever your OpenRouter account's default is. Change it with
+  `effort` in the [Settings](Settings).
+- To change model later, pick OpenRouter again in `/switchgm`, or set `openrouter_model` in the
+  [Settings](Settings).
 
 ## Local models
 
@@ -144,11 +184,12 @@ Play with a model running on your own computer, or another one at home. It's fre
 
 - **Change your GM** in the game with `/switchgm`: it asks the same question as the first start. For Claude it
   uses your API key if you have one, otherwise your Claude CLI login. You can also set `backend` in the
-  [Settings](Settings): `"gemini"`, `"chatgpt"`, `"local"`, or for Claude `"cli"` (Claude CLI) or `"api"` (a key).
+  [Settings](Settings): `"gemini"`, `"chatgpt"`, `"openrouter"`, `"local"`, or for Claude `"cli"` (Claude CLI) or
+  `"api"` (a key).
 - **A story keeps the GM it was started with**, which remembers it. If that GM stops working (say you log out of
   Claude CLI, or sign out of ChatGPT) or you switch, the story moves to the new GM, which gets a recap of the
   story so far and picks up where you left off. The game tells you when this happens.
-- **Your keys:** type `/apikey` to add or replace the key for the GM you're using (`/apikey claude` or
-  `/apikey gemini` to pick), or `/apikey forget` to remove it.
+- **Your keys:** type `/apikey` to add or replace the key for the GM you're using (`/apikey claude`,
+  `/apikey gemini` or `/apikey openrouter` to pick), or `/apikey forget` to remove it.
 - **No GM at all?** The game still runs, with the GM offline, and tells you why and what to do. Commands like
   `/roll`, `/check` and `/rules` work without it.
